@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica ARUC - Bienestar para Padres</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Lora:wght@400;600&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Open Sans', sans-serif;
+            /* Se actualiza con la nueva imagen de fondo proporcionada por el usuario */
+            background-image: url('fondo.png');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        
+        h1, h2 {
+            font-family: 'Montserrat', sans-serif;
+        }
+        h3, h4 {
+            font-family: 'Lora', serif;
+        }
+
+        /* Paleta de colores ajustada para mayor contraste y calidez */
+        .text-verde-olivo { color: #FFFBEB; } /* Tono crema cálido para el título principal */
+        .text-terracota { color: #FFC72C; } /* Dorado suave para subtítulos */
+        .text-indigo { color: #FFFFFF; }
+        .bg-verde-olivo { background-color: #FFFBEB; }
+        .bg-terracota { background-color: #FFC72C; }
+        .bg-indigo { background-color: #3498DB; } 
+        
+        .footer-border {
+            border-top: 2px solid rgba(255, 255, 255, 0.4);
+        }
+
+        .text-container {
+            /* Sombra de texto general para párrafos y otros elementos */
+            text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.7);
+        }
+
+        /* Sombra más intensa y definida específicamente para los títulos para que resalten */
+        h1, h2, h3, h4 {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9);
+        }
+
+        /* Estilos para el reproductor de audio con la nueva paleta */
+        audio::-webkit-media-controls-panel {
+            background-color: rgba(85, 107, 47, 0.8); /* Verde olivo semitransparente */
+            border-radius: 8px;
+        }
+        audio::-webkit-media-controls-play-button,
+        audio::-webkit-media-controls-mute-button {
+            background-color: rgba(139, 94, 60, 0.8); /* Marrón cálido semitransparente */
+            border-radius: 50%;
+        }
+        audio::-webkit-media-controls-current-time-display,
+        audio::-webkit-media-controls-time-remaining-display {
+            color: #ffffff;
+        }
+    </style>
+</head>
+
+<body class="text-indigo">
+
+    <!-- Reproductor de audio local. -->
+    <audio controls autoplay loop class="fixed bottom-4 right-4 w-72 z-50 rounded-lg shadow-lg backdrop-blur-sm bg-white/10">
+        <source src="gym.mp3" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </audio>
+
+    <!-- Panel de contenido -->
+    <div class="text-container max-w-3xl mx-auto p-6 md:p-10">
+        
+        <!-- Encabezado -->
+        <header class="text-center mb-10">
+            <h1 class="text-3xl md:text-5xl font-bold text-verde-olivo mb-4 tracking-tight">¡Mamá, Papá, Recarguen su Energía!</h1>
+            <h2 class="text-xl md:text-2xl text-terracota">5 Minutos para Desactivar el Estrés</h2>
+        </header>
+
+        <!-- Introducción -->
+        <section class="text-center mb-12">
+            <div class="inline-block bg-white/20 backdrop-blur-sm p-4 rounded-full shadow-md mb-4">
+                 <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            </div>
+            <p class="text-lg md:text-xl max-w-2xl mx-auto">
+                Entre tareas, trabajo y responsabilidades, tu bienestar es la clave. Regálate este pequeño oasis de calma para recargar tu paciencia y energía.
+            </p>
+        </section>
+
+        <!-- 3 Pasos -->
+        <main class="space-y-12 mb-16">
+            
+            <!-- Paso 1 -->
+            <div>
+                <h3 class="text-2xl font-semibold text-terracota mb-3 text-center">1. Ancla tus Pies: Conecta con la Tierra</h3>
+                <p class="text-base leading-relaxed text-center">
+                    Donde sea que estés, detente. Siente firmemente tus pies sobre el suelo. Imagina que de ellos crecen raíces que te conectan a la tierra, dándote estabilidad y soporte. Eres fuerte, estás aquí y ahora.
+                </p>
+            </div>
+
+            <!-- Paso 2 -->
+            <div>
+                <h3 class="text-2xl font-semibold text-terracota mb-3 text-center">2. Respira y Suelta: Libera la Tensión</h3>
+                <p class="text-base leading-relaxed text-center">
+                    Cierra los ojos si te sientes cómodo. Inhala lentamente por la nariz contando hasta 4. Siente cómo el aire llena tus pulmones. Ahora, exhala muy despacio por la boca, como si soplaras una vela, contando hasta 6. Repite 3 veces y siente cómo la tensión se va con cada exhalación.
+                </p>
+            </div>
+
+            <!-- Paso 3 -->
+            <div>
+                <h3 class="text-2xl font-semibold text-terracota mb-3 text-center">3. Enfoca un Sentido: Vuelve al Presente</h3>
+                <p class="text-base leading-relaxed text-center">
+                    Abre los ojos y, sin juzgar, nombra mentalmente: <br>
+                    • <strong>3 cosas que puedas ver</strong> (una lámpara, el color de la pared, una planta). <br>
+                    • <strong>2 sonidos que puedas oír</strong> (el tráfico, tu propia respiración, un pájaro). <br>
+                    • <strong>1 sensación física</strong> (la tela de tu ropa, la silla bajo ti, la temperatura del aire).
+                </p>
+            </div>
+
+        </main>
+
+        <!-- Cierre Inspirador -->
+        <section class="text-center mb-12">
+            <h4 class="text-xl md:text-2xl font-semibold text-verde-olivo mb-4">"Cuidarte a ti es el mejor regalo para tu familia. Tu calma es su calma."</h4>
+        </section>
+
+        <!-- Servicios -->
+        <section id="servicios" class="bg-black/20 backdrop-blur-sm rounded-lg p-6 md:p-8 shadow-lg mb-12">
+            <h2 class="text-2xl md:text-3xl font-bold text-center mb-6">Te puedo ayudar</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Talleres -->
+                <div class="text-center md:text-left">
+                    <h3 class="text-xl font-semibold text-terracota mb-3">Talleres y Pláticas (Sin Costo)</h3>
+                    <p class="mb-3">Para alumnos y docentes, sujeto a disponibilidad. ¡Pide informes!</p>
+                    <p class="text-sm font-semibold text-white/80">Temas: Adicciones, Bullying, Autoestima, Noviazgo, Resiliencia, Depresión, Escuela para padres, Orientación psicológica.</p>
+                </div>
+                <!-- Terapia -->
+                <div class="text-center md:text-left">
+                    <h3 class="text-xl font-semibold text-terracota mb-3">Terapia Psicológica</h3>
+                    <p class="mb-3">Para niños, adolescentes y adultos. Modalidad online o presencial.</p>
+                    <p class="text-sm font-semibold text-white/80">Áreas: Violencia, Bullying, Estrés, Depresión, Impulsividad, Alimentación, Irritabilidad, Adolescencia, Personalidad y Autoestima.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Pie de página con Redes Sociales y Contacto -->
+        <footer class="text-center footer-border pt-8 pb-20"> <!-- Padding bottom to avoid overlap with audio player -->
+            <div class="flex justify-center space-x-6 mb-6">
+                <a href="https://fb.com/AlbertoAngelesPsi" target="_blank" class="hover:text-terracota transition-colors duration-300">
+                    <i class="fab fa-facebook-f fa-2x"></i>
+                </a>
+                <a href="https://www.instagram.com/psi.albertoangeles/" target="_blank" class="hover:text-terracota transition-colors duration-300">
+                    <i class="fab fa-instagram fa-2x"></i>
+                </a>
+                <a href="https://youtube.com/@AlbertoAngelesPsi" target="_blank" class="hover:text-terracota transition-colors duration-300">
+                    <i class="fab fa-youtube fa-2x"></i>
+                </a>
+            </div>
+
+            <a href="https://wa.me/527226540066?text=Hola,%20me%20gustaría%20pedir%20informes%20sobre%20los%20talleres%20o%20consultas%20psicológicas." target="_blank" class="inline-block bg-green-500 text-white font-bold py-3 px-6 rounded-full hover:bg-green-600 transition-colors duration-300 shadow-md mb-6 no-underline">
+                <i class="fab fa-whatsapp mr-2"></i> Pedir Informes por WhatsApp
+            </a>
+            
+            <p class="mb-8">Licenciado en Psicología Alberto Angeles será un placer atenderte</p>
+
+            <img src="logofinal.png" alt="Logo Clínica ARUC" class="mx-auto h-32 w-auto">
+            
+            <p class="text-xs text-white/70 mt-6">
+                Obra: Gymnopédie nº 1, Satie. Música de https://www.fiftysounds.com/es/
+            </p>
+        </footer>
+
+    </div>
+</body>
+
+</html>
+
